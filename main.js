@@ -38,7 +38,7 @@ console.log("2.2",estAbordable(premier))
 
 function appliquerRemise(prix , remise = 10){
 
-    nouveauPrix = prix - (1 * remise / 100)
+   const nouveauPrix = prix - (1 * remise / 100)
 
     return nouveauPrix
 }
@@ -105,7 +105,7 @@ const motos = vehicules.filter(
 ).map(
     (f)=> f.modele
 )
-console.log("4.3",motos)
+console.log("4.3", motos)
 
 
 const findVehicule = (id) =>{
@@ -120,6 +120,11 @@ const some = vehicules.some((f)=> f.type === "bateau")
 const every = vehicules.every((f)=> f.annee > 2015)
 
 console.log("4.5", some ,every )
+
+const valeurStock = disponibles.reduce(
+    (somme, f) => somme + f.prix, 0
+)
+console.log(valeurStock)
 
 // ===== Partie 5 · Modules =====
 // (créez utils.js, puis importez ici)
