@@ -1,3 +1,4 @@
+console.log("===== Garage de Rhône =====");
 // Lancer ce fichier dans le terminal : node main.js
 
 import { vehicules } from "./vehicules.js";
